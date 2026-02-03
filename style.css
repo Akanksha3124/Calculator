@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #667eea, #8f6faf);
+}
+
+/* CARD */
+.calculator {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+
+  padding: 20px;
+  border-radius: 20px;
+
+  width: 300px;
+
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* DISPLAY */
+#display {
+  width: 100%;
+  height: 60px;
+
+  border: none;
+  border-radius: 12px;
+
+  margin-bottom: 15px;
+
+  font-size: 26px;
+  text-align: right;
+  padding: 10px;
+
+  background: white;
+}
+
+/* BUTTON GRID */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* BUTTON STYLE */
+button {
+  padding: 15px;
+  font-size: 18px;
+
+  border: none;
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  background: white;
+  transition: 0.2s;
+}
+
+/* hover */
+button:hover {
+  transform: scale(1.05);
+}
+
+/* operators */
+.operator {
+  background: #ffd166;
+}
+
+/* equals */
+.equals {
+  background: #06d6a0;
+  color: white;
+}
+
+/* zero spans 2 columns */
+.zero {
+  grid-column: span 2;
+}
